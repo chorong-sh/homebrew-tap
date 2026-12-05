@@ -5,21 +5,21 @@
 class Prsync < Formula
   desc "Match open pull requests to live coding agent tabs"
   homepage "https://chorong.sh"
-  version "0.1.1"
+  version "0.2.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/chorong-sh/chorong/releases/download/v0.1.1/prsync_0.1.1_darwin_amd64.tar.gz"
-      sha256 "7c00ace1f567dc7f89977fdceed7e266f0de18d4405ee7e942c09267cff41240"
+      url "https://github.com/chorong-sh/chorong/releases/download/v0.2.0/prsync_0.2.0_darwin_amd64.tar.gz"
+      sha256 "e1f5c6d6cafff2700aac8dd32594026501ebeb404d8b0d0e3e5999990cebe124"
 
       define_method(:install) do
         bin.install "prsync"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/chorong-sh/chorong/releases/download/v0.1.1/prsync_0.1.1_darwin_arm64.tar.gz"
-      sha256 "1d0d1fccccaf4e8da1a0957314e2c66128e502b806fb5ec8045e7226d697c174"
+      url "https://github.com/chorong-sh/chorong/releases/download/v0.2.0/prsync_0.2.0_darwin_arm64.tar.gz"
+      sha256 "c172446b603b717eaf95e548bf2e9f98d877fc29d8088a7383f0edb21ed98a01"
 
       define_method(:install) do
         bin.install "prsync"
@@ -29,15 +29,15 @@ class Prsync < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/chorong-sh/chorong/releases/download/v0.1.1/prsync_0.1.1_linux_amd64.tar.gz"
-      sha256 "716a6c95656f25f83ef03b8a4541bfd098a2f413d1c8b3caa8a5edf643744103"
+      url "https://github.com/chorong-sh/chorong/releases/download/v0.2.0/prsync_0.2.0_linux_amd64.tar.gz"
+      sha256 "63ba88ccd7e55cc28bd1c24675a741b38eb27a5b05236525f1317cb76e3490cb"
       define_method(:install) do
         bin.install "prsync"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/chorong-sh/chorong/releases/download/v0.1.1/prsync_0.1.1_linux_arm64.tar.gz"
-      sha256 "8f11634396d47cda48fe17fc6eaad9e7523a8c298b0cf1aa14e3addc89854fba"
+      url "https://github.com/chorong-sh/chorong/releases/download/v0.2.0/prsync_0.2.0_linux_arm64.tar.gz"
+      sha256 "52e4ed340a42844514746959c35daf4e5fa9cf8578eafe4fdaedc326ff68b51b"
       define_method(:install) do
         bin.install "prsync"
       end
