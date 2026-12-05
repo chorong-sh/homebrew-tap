@@ -5,21 +5,21 @@
 class Genfiles < Formula
   desc "Verify generated files and their regeneration commands stay in sync"
   homepage "https://chorong.sh"
-  version "0.1.1"
+  version "0.2.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/chorong-sh/chorong/releases/download/v0.1.1/genfiles_0.1.1_darwin_amd64.tar.gz"
-      sha256 "178f4b806de2b31e724d66337e1e97e6fd7bdd63a9372ce3054b991d88ef9d90"
+      url "https://github.com/chorong-sh/chorong/releases/download/v0.2.0/genfiles_0.2.0_darwin_amd64.tar.gz"
+      sha256 "5a3901e5a9e318cfeb3aee89b33e55603d2ea021d84487f1829b27990126e2b8"
 
       define_method(:install) do
         bin.install "genfiles"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/chorong-sh/chorong/releases/download/v0.1.1/genfiles_0.1.1_darwin_arm64.tar.gz"
-      sha256 "8fbf5ae1446c257f943e857b131dc9962864fad9c2adddfa07e53c78afe16286"
+      url "https://github.com/chorong-sh/chorong/releases/download/v0.2.0/genfiles_0.2.0_darwin_arm64.tar.gz"
+      sha256 "80e20b30a88ed591bb6044c0921ff417b3c74a8fb6b36577cc249912ee4c8513"
 
       define_method(:install) do
         bin.install "genfiles"
@@ -29,15 +29,15 @@ class Genfiles < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/chorong-sh/chorong/releases/download/v0.1.1/genfiles_0.1.1_linux_amd64.tar.gz"
-      sha256 "d5d7d536c5db9fa48928271c693b174da05a83c4a84aa64d2a7db794e2d5a2ba"
+      url "https://github.com/chorong-sh/chorong/releases/download/v0.2.0/genfiles_0.2.0_linux_amd64.tar.gz"
+      sha256 "f5b5d3ba2b723aa7af8b297ec90cc170a3cee48125c47bf4604f22990685808b"
       define_method(:install) do
         bin.install "genfiles"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/chorong-sh/chorong/releases/download/v0.1.1/genfiles_0.1.1_linux_arm64.tar.gz"
-      sha256 "a004c98681c8e4fefba304a1cff14fadbd3b4820e036171be73551a31dc7525e"
+      url "https://github.com/chorong-sh/chorong/releases/download/v0.2.0/genfiles_0.2.0_linux_arm64.tar.gz"
+      sha256 "0572a30ab638f32dc58e894ac20c5a01e8911ee469c7f75f6bc1f21a5e47a1b8"
       define_method(:install) do
         bin.install "genfiles"
       end
