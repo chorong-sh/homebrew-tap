@@ -5,13 +5,13 @@
 class Chorong < Formula
   desc "Composable CLI tools for a human-in-the-loop coding agent factory"
   homepage "https://chorong.sh"
-  version "0.1.1"
+  version "0.2.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/chorong-sh/chorong/releases/download/v0.1.1/chorong_0.1.1_darwin_amd64.tar.gz"
-      sha256 "94ae7fc3a7108a1038fb449bb18eddf0f4a0fe3efb1a27dd6e5007c6f548b2e5"
+      url "https://github.com/chorong-sh/chorong/releases/download/v0.2.0/chorong_0.2.0_darwin_amd64.tar.gz"
+      sha256 "5a596f29cc5c8a4981391903b4d2575bb2024a3895777173edb37077e29644d5"
 
       define_method(:install) do
         bin.install "agentbus"
@@ -33,8 +33,8 @@ class Chorong < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/chorong-sh/chorong/releases/download/v0.1.1/chorong_0.1.1_darwin_arm64.tar.gz"
-      sha256 "864b7ca649dcfab1b2fcf080768fa44a6452405bf7a9f6a6fe304084c9012a97"
+      url "https://github.com/chorong-sh/chorong/releases/download/v0.2.0/chorong_0.2.0_darwin_arm64.tar.gz"
+      sha256 "8d6b3188b10ff489cb0aae63ab318eeca839a12ceaa1b7f35c6092a5a190a7ac"
 
       define_method(:install) do
         bin.install "agentbus"
@@ -59,8 +59,8 @@ class Chorong < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/chorong-sh/chorong/releases/download/v0.1.1/chorong_0.1.1_linux_amd64.tar.gz"
-      sha256 "d3908a46c9ea38950db52f2b61b935c4ac6db2ce8b63f9e1aa79cc8e5bf0eb5a"
+      url "https://github.com/chorong-sh/chorong/releases/download/v0.2.0/chorong_0.2.0_linux_amd64.tar.gz"
+      sha256 "c5912dc7e5905a8790a944c7b3f53bc7d5eade9ccbac8dad5b5517baa933e0e1"
       define_method(:install) do
         bin.install "agentbus"
         bin.install "agentbusd"
@@ -81,8 +81,8 @@ class Chorong < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/chorong-sh/chorong/releases/download/v0.1.1/chorong_0.1.1_linux_arm64.tar.gz"
-      sha256 "a40e99856dddf302574df1bac7e1fca4caf2dbd8c54e4e4bb89322d2600f4c1d"
+      url "https://github.com/chorong-sh/chorong/releases/download/v0.2.0/chorong_0.2.0_linux_arm64.tar.gz"
+      sha256 "6480179d729060602b87530cb76934efca15fab5f6a9bfc0eff453e5d96c6490"
       define_method(:install) do
         bin.install "agentbus"
         bin.install "agentbusd"
