@@ -5,21 +5,21 @@
 class Decide < Formula
   desc "Human-in-the-loop inbox for coding agent questions and approvals"
   homepage "https://chorong.sh"
-  version "0.1.1"
+  version "0.2.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/chorong-sh/chorong/releases/download/v0.1.1/decide_0.1.1_darwin_amd64.tar.gz"
-      sha256 "881117cc80a49a592d014eeada84abf12e6e6615f327d4d8c88a5c9a88de5043"
+      url "https://github.com/chorong-sh/chorong/releases/download/v0.2.0/decide_0.2.0_darwin_amd64.tar.gz"
+      sha256 "ea06f73cfee91f492334d28c4cbd8ff3e22a45ded2fad85d0ae1f4cdec38e6d6"
 
       define_method(:install) do
         bin.install "decide"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/chorong-sh/chorong/releases/download/v0.1.1/decide_0.1.1_darwin_arm64.tar.gz"
-      sha256 "24fac03a7f6b854410b0e14b0e7c8d35b4a7d3ac223c2515fc277bafc2c9fd2d"
+      url "https://github.com/chorong-sh/chorong/releases/download/v0.2.0/decide_0.2.0_darwin_arm64.tar.gz"
+      sha256 "fb1e6baa1659df21c9a6f5716081b684c9686dd0b97d94c76b11fa813b2ebf10"
 
       define_method(:install) do
         bin.install "decide"
@@ -29,15 +29,15 @@ class Decide < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/chorong-sh/chorong/releases/download/v0.1.1/decide_0.1.1_linux_amd64.tar.gz"
-      sha256 "caeae50326ae20efcd87e12da9a1d4011132d99a365547fab68936a29b54e19a"
+      url "https://github.com/chorong-sh/chorong/releases/download/v0.2.0/decide_0.2.0_linux_amd64.tar.gz"
+      sha256 "59cdb7edd0a4a09075ced22a99d16f9af94d1d0f92b767fabeadb5666fa72c60"
       define_method(:install) do
         bin.install "decide"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/chorong-sh/chorong/releases/download/v0.1.1/decide_0.1.1_linux_arm64.tar.gz"
-      sha256 "7cd6c0976498d848743cce6f0d3a45de5205dc2a5e62baa56cc71e761172314d"
+      url "https://github.com/chorong-sh/chorong/releases/download/v0.2.0/decide_0.2.0_linux_arm64.tar.gz"
+      sha256 "a223b3a1fe995e2bd0f6f86662e74d54d5acf5d711efa9f31ecb465376537310"
       define_method(:install) do
         bin.install "decide"
       end
