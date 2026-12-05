@@ -5,13 +5,13 @@
 class Agentbus < Formula
   desc "Local message bus and checkout leases between coding agents"
   homepage "https://chorong.sh"
-  version "0.1.1"
+  version "0.2.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/chorong-sh/chorong/releases/download/v0.1.1/agentbus_0.1.1_darwin_amd64.tar.gz"
-      sha256 "f7b07d0bc0e80b3c75962b15356c2ad63ea63275ce5aece26656a63d11ce658f"
+      url "https://github.com/chorong-sh/chorong/releases/download/v0.2.0/agentbus_0.2.0_darwin_amd64.tar.gz"
+      sha256 "de44fdb149338f3b6d438693c1259d992c1d01577c675d8d90eee255e40a03fa"
 
       define_method(:install) do
         bin.install "agentbus"
@@ -19,8 +19,8 @@ class Agentbus < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/chorong-sh/chorong/releases/download/v0.1.1/agentbus_0.1.1_darwin_arm64.tar.gz"
-      sha256 "6f6fe93387ba65ed8b2395b280d660cb8a418fc13f45f3b2ae29c75079ef8758"
+      url "https://github.com/chorong-sh/chorong/releases/download/v0.2.0/agentbus_0.2.0_darwin_arm64.tar.gz"
+      sha256 "6f5a7c71c5ebf19c0aaa9bda652a5b62fcb6da9e16308a11bb3a8e0aeefd5af1"
 
       define_method(:install) do
         bin.install "agentbus"
@@ -31,16 +31,16 @@ class Agentbus < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/chorong-sh/chorong/releases/download/v0.1.1/agentbus_0.1.1_linux_amd64.tar.gz"
-      sha256 "a06058697ac3b30c72a91a783a302b0b6e532b21844cb8175149ff457c0ad4d0"
+      url "https://github.com/chorong-sh/chorong/releases/download/v0.2.0/agentbus_0.2.0_linux_amd64.tar.gz"
+      sha256 "3197ca88b9ceefd0a363e7a624f00d14530ed36cc98ff42e6a9e9f70a999d864"
       define_method(:install) do
         bin.install "agentbus"
         bin.install "agentbusd"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/chorong-sh/chorong/releases/download/v0.1.1/agentbus_0.1.1_linux_arm64.tar.gz"
-      sha256 "7aa18a50b1db51b8351e385bb241c5e96e3a9e58525a98d85db61a931bb8944e"
+      url "https://github.com/chorong-sh/chorong/releases/download/v0.2.0/agentbus_0.2.0_linux_arm64.tar.gz"
+      sha256 "cf98c25a978e2cb232c58226bd101fe4c86b2f85648d6b3d98ab99baf31e8ff0"
       define_method(:install) do
         bin.install "agentbus"
         bin.install "agentbusd"
