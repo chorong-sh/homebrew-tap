@@ -5,21 +5,21 @@
 class Docsync < Formula
   desc "List documentation files likely made stale by a code change"
   homepage "https://chorong.sh"
-  version "0.1.1"
+  version "0.2.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/chorong-sh/chorong/releases/download/v0.1.1/docsync_0.1.1_darwin_amd64.tar.gz"
-      sha256 "2328cbbf4e11f6eebb295010d0976a7d9da0dd971f6b967f16f7e6d1871254cf"
+      url "https://github.com/chorong-sh/chorong/releases/download/v0.2.0/docsync_0.2.0_darwin_amd64.tar.gz"
+      sha256 "9b68d1b5e27010d174e7238c8b161bc85ded271f0856190fdca71474a92a9dd2"
 
       define_method(:install) do
         bin.install "docsync"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/chorong-sh/chorong/releases/download/v0.1.1/docsync_0.1.1_darwin_arm64.tar.gz"
-      sha256 "104fb1c216a7d9c1049dbf3698a2a20482244c11d94293fbd6d954fb50fe91d8"
+      url "https://github.com/chorong-sh/chorong/releases/download/v0.2.0/docsync_0.2.0_darwin_arm64.tar.gz"
+      sha256 "d0b55427004bbc4a9246523f3fd91cf1f3b54aeb22eef1177c645596d3091d8a"
 
       define_method(:install) do
         bin.install "docsync"
@@ -29,15 +29,15 @@ class Docsync < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/chorong-sh/chorong/releases/download/v0.1.1/docsync_0.1.1_linux_amd64.tar.gz"
-      sha256 "29e7bb14ffcb4a2e2fa2f1da1345227f22938d1448f101591546edd25b1f36f4"
+      url "https://github.com/chorong-sh/chorong/releases/download/v0.2.0/docsync_0.2.0_linux_amd64.tar.gz"
+      sha256 "9be1df359bd55408c1e195a9fc365ca836f256988e16125e3bf3eafe1985ac0e"
       define_method(:install) do
         bin.install "docsync"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/chorong-sh/chorong/releases/download/v0.1.1/docsync_0.1.1_linux_arm64.tar.gz"
-      sha256 "b8b1fba009f1762617c2dd7e0ba18e7aefc7839e54c6b739619a4aff360eba50"
+      url "https://github.com/chorong-sh/chorong/releases/download/v0.2.0/docsync_0.2.0_linux_arm64.tar.gz"
+      sha256 "3bc28b8b4937c5856f9988a8e891becac250f7507e6b352915c33063d764a67c"
       define_method(:install) do
         bin.install "docsync"
       end
