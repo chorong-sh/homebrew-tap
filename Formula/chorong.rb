@@ -5,16 +5,17 @@
 class Chorong < Formula
   desc "Composable CLI tools for a human-in-the-loop coding agent factory"
   homepage "https://chorong.sh"
-  version "0.2.0"
+  version "0.3.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/chorong-sh/chorong/releases/download/v0.2.0/chorong_0.2.0_darwin_amd64.tar.gz"
-      sha256 "5a596f29cc5c8a4981391903b4d2575bb2024a3895777173edb37077e29644d5"
+      url "https://github.com/chorong-sh/chorong/releases/download/v0.3.0/chorong_0.3.0_darwin_amd64.tar.gz"
+      sha256 "9a36702e40050330f1306307f608448d99f64351d3763e4adf21fa023ee7d919"
 
       define_method(:install) do
         bin.install "agentbus"
+        bin.install "agentbus-paseo-plugin"
         bin.install "agentbusd"
         bin.install "decide"
         bin.install "docsync"
@@ -30,14 +31,16 @@ class Chorong < Formula
         bin.install "gh-throttle"
         bin.install "orgctl"
         bin.install "prsync"
+        bin.install "quotapace"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/chorong-sh/chorong/releases/download/v0.2.0/chorong_0.2.0_darwin_arm64.tar.gz"
-      sha256 "8d6b3188b10ff489cb0aae63ab318eeca839a12ceaa1b7f35c6092a5a190a7ac"
+      url "https://github.com/chorong-sh/chorong/releases/download/v0.3.0/chorong_0.3.0_darwin_arm64.tar.gz"
+      sha256 "47b51d471a79f41c0c424a6733e26736010fca307915c7c20a8f468abb991e08"
 
       define_method(:install) do
         bin.install "agentbus"
+        bin.install "agentbus-paseo-plugin"
         bin.install "agentbusd"
         bin.install "decide"
         bin.install "docsync"
@@ -53,16 +56,18 @@ class Chorong < Formula
         bin.install "gh-throttle"
         bin.install "orgctl"
         bin.install "prsync"
+        bin.install "quotapace"
       end
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/chorong-sh/chorong/releases/download/v0.2.0/chorong_0.2.0_linux_amd64.tar.gz"
-      sha256 "c5912dc7e5905a8790a944c7b3f53bc7d5eade9ccbac8dad5b5517baa933e0e1"
+      url "https://github.com/chorong-sh/chorong/releases/download/v0.3.0/chorong_0.3.0_linux_amd64.tar.gz"
+      sha256 "06bfdbce6e19ed540c16bd9fab39f2ff8195fa7f9b35c044c49dc3dca499171e"
       define_method(:install) do
         bin.install "agentbus"
+        bin.install "agentbus-paseo-plugin"
         bin.install "agentbusd"
         bin.install "decide"
         bin.install "docsync"
@@ -78,13 +83,15 @@ class Chorong < Formula
         bin.install "gh-throttle"
         bin.install "orgctl"
         bin.install "prsync"
+        bin.install "quotapace"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/chorong-sh/chorong/releases/download/v0.2.0/chorong_0.2.0_linux_arm64.tar.gz"
-      sha256 "6480179d729060602b87530cb76934efca15fab5f6a9bfc0eff453e5d96c6490"
+      url "https://github.com/chorong-sh/chorong/releases/download/v0.3.0/chorong_0.3.0_linux_arm64.tar.gz"
+      sha256 "67eec281bee809a00ab43ea502653d9615c17d8bbb658a528b8231e971f889f6"
       define_method(:install) do
         bin.install "agentbus"
+        bin.install "agentbus-paseo-plugin"
         bin.install "agentbusd"
         bin.install "decide"
         bin.install "docsync"
@@ -100,6 +107,7 @@ class Chorong < Formula
         bin.install "gh-throttle"
         bin.install "orgctl"
         bin.install "prsync"
+        bin.install "quotapace"
       end
     end
   end
@@ -113,4 +121,5 @@ class Chorong < Formula
   conflicts_with "gh-ask"
   conflicts_with "docsync"
   conflicts_with "genfiles"
+  conflicts_with "quotapace"
 end
