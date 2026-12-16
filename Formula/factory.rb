@@ -5,21 +5,21 @@
 class Factory < Formula
   desc "Mirror Jira/GitHub issues, rank ready work, enforce start gates, and dispatch coding agents"
   homepage "https://chorong.sh"
-  version "0.2.0"
+  version "0.3.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/chorong-sh/chorong/releases/download/v0.2.0/factory_0.2.0_darwin_amd64.tar.gz"
-      sha256 "7946118127b8c998fa27338f428979883334342977b09ef9ff0ed25745991500"
+      url "https://github.com/chorong-sh/chorong/releases/download/v0.3.0/factory_0.3.0_darwin_amd64.tar.gz"
+      sha256 "b3e4af1f64d81518ddf724d47107098af086861608bd9ecb2d5a8b0534356b8c"
 
       define_method(:install) do
         bin.install "factory"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/chorong-sh/chorong/releases/download/v0.2.0/factory_0.2.0_darwin_arm64.tar.gz"
-      sha256 "037ed0528f75a355a6a9c28b148d8a16613f35540fa6753092d157dc69497ac7"
+      url "https://github.com/chorong-sh/chorong/releases/download/v0.3.0/factory_0.3.0_darwin_arm64.tar.gz"
+      sha256 "07f6a1f7f16f4c183cb635f6cd554ca89e1628130fb0605d0079e50897153586"
 
       define_method(:install) do
         bin.install "factory"
@@ -29,15 +29,15 @@ class Factory < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/chorong-sh/chorong/releases/download/v0.2.0/factory_0.2.0_linux_amd64.tar.gz"
-      sha256 "6838e2548e9a80e5b710167088158d8e4bd2830fe610ed92b09021b3ddc6dc7a"
+      url "https://github.com/chorong-sh/chorong/releases/download/v0.3.0/factory_0.3.0_linux_amd64.tar.gz"
+      sha256 "0c3a4629e0425ca411a908f6423b52238b4fce034818629f37b44eaa460c2ef8"
       define_method(:install) do
         bin.install "factory"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/chorong-sh/chorong/releases/download/v0.2.0/factory_0.2.0_linux_arm64.tar.gz"
-      sha256 "ba75c41ecee1fb44fab7bacfe438020cd3c9d22ad97b4e608ccff7143b37f9d3"
+      url "https://github.com/chorong-sh/chorong/releases/download/v0.3.0/factory_0.3.0_linux_arm64.tar.gz"
+      sha256 "dc38e5437abec9bb3e6ba9a40c24476e70ae41ec38f8c5bf696177040f5520b7"
       define_method(:install) do
         bin.install "factory"
       end
