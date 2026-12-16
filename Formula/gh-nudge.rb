@@ -5,13 +5,13 @@
 class GhNudge < Formula
   desc "GitHub PR workflow CLI suite (gh-nudge, gh-approve, gh-merge, gh-throttle, gh-codeowners, gh-slack, gh-storage)"
   homepage "https://chorong.sh"
-  version "0.2.0"
+  version "0.3.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/chorong-sh/chorong/releases/download/v0.2.0/gh-nudge_0.2.0_darwin_amd64.tar.gz"
-      sha256 "453c81ed9797de3177a97af6e181dc09cc0975388bb344fd2bd4a33555ec1702"
+      url "https://github.com/chorong-sh/chorong/releases/download/v0.3.0/gh-nudge_0.3.0_darwin_amd64.tar.gz"
+      sha256 "da373990595ed74d95a93e50c623a8193bb90569de8d8683234c27301e2d8176"
 
       define_method(:install) do
         bin.install "gh-approve"
@@ -24,8 +24,8 @@ class GhNudge < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/chorong-sh/chorong/releases/download/v0.2.0/gh-nudge_0.2.0_darwin_arm64.tar.gz"
-      sha256 "27f4ed45191f05af0982a6106d0c989d2e1bf18f729c4ce3db9fe0af65945a07"
+      url "https://github.com/chorong-sh/chorong/releases/download/v0.3.0/gh-nudge_0.3.0_darwin_arm64.tar.gz"
+      sha256 "e51e3725edcbfe269cd9079c1a924cc02eac382030084fed5148bc0c0932b281"
 
       define_method(:install) do
         bin.install "gh-approve"
@@ -41,8 +41,8 @@ class GhNudge < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/chorong-sh/chorong/releases/download/v0.2.0/gh-nudge_0.2.0_linux_amd64.tar.gz"
-      sha256 "d49b9e6083226b9445a4a7969c005aeea381c4ca6e5e29e55e72da5788e41e81"
+      url "https://github.com/chorong-sh/chorong/releases/download/v0.3.0/gh-nudge_0.3.0_linux_amd64.tar.gz"
+      sha256 "930bb3eaa0e84b840e6eb1166fdee054157f96bdfae61ad2f0b7ae8bd79f6d7d"
       define_method(:install) do
         bin.install "gh-approve"
         bin.install "gh-codeowners"
@@ -54,8 +54,8 @@ class GhNudge < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/chorong-sh/chorong/releases/download/v0.2.0/gh-nudge_0.2.0_linux_arm64.tar.gz"
-      sha256 "d78e959f7c12043aa17fabb0f44f1e683ea22cbdcaa8d812421d1a21c47c3bff"
+      url "https://github.com/chorong-sh/chorong/releases/download/v0.3.0/gh-nudge_0.3.0_linux_arm64.tar.gz"
+      sha256 "b26ff5c4082a22f196d21909cbd58480bb40352f34474ef047f0ef0d63b76ab2"
       define_method(:install) do
         bin.install "gh-approve"
         bin.install "gh-codeowners"
