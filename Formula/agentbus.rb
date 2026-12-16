@@ -5,25 +5,27 @@
 class Agentbus < Formula
   desc "Local message bus and checkout leases between coding agents"
   homepage "https://chorong.sh"
-  version "0.2.0"
+  version "0.3.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/chorong-sh/chorong/releases/download/v0.2.0/agentbus_0.2.0_darwin_amd64.tar.gz"
-      sha256 "de44fdb149338f3b6d438693c1259d992c1d01577c675d8d90eee255e40a03fa"
+      url "https://github.com/chorong-sh/chorong/releases/download/v0.3.0/agentbus_0.3.0_darwin_amd64.tar.gz"
+      sha256 "5f6b6b406aa89a4c99f669e7e361481ca6ec860e768b9abdf8be566a7fcac696"
 
       define_method(:install) do
         bin.install "agentbus"
+        bin.install "agentbus-paseo-plugin"
         bin.install "agentbusd"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/chorong-sh/chorong/releases/download/v0.2.0/agentbus_0.2.0_darwin_arm64.tar.gz"
-      sha256 "6f5a7c71c5ebf19c0aaa9bda652a5b62fcb6da9e16308a11bb3a8e0aeefd5af1"
+      url "https://github.com/chorong-sh/chorong/releases/download/v0.3.0/agentbus_0.3.0_darwin_arm64.tar.gz"
+      sha256 "e57747a57afd543fd8bb30f136faca9fddda0a2cf369fc8782acf0c013fdf9d8"
 
       define_method(:install) do
         bin.install "agentbus"
+        bin.install "agentbus-paseo-plugin"
         bin.install "agentbusd"
       end
     end
@@ -31,18 +33,20 @@ class Agentbus < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/chorong-sh/chorong/releases/download/v0.2.0/agentbus_0.2.0_linux_amd64.tar.gz"
-      sha256 "3197ca88b9ceefd0a363e7a624f00d14530ed36cc98ff42e6a9e9f70a999d864"
+      url "https://github.com/chorong-sh/chorong/releases/download/v0.3.0/agentbus_0.3.0_linux_amd64.tar.gz"
+      sha256 "f5de15b5200194d883293c79ef92ac2e196a20d8c6e50a2772279d59986e888c"
       define_method(:install) do
         bin.install "agentbus"
+        bin.install "agentbus-paseo-plugin"
         bin.install "agentbusd"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/chorong-sh/chorong/releases/download/v0.2.0/agentbus_0.2.0_linux_arm64.tar.gz"
-      sha256 "cf98c25a978e2cb232c58226bd101fe4c86b2f85648d6b3d98ab99baf31e8ff0"
+      url "https://github.com/chorong-sh/chorong/releases/download/v0.3.0/agentbus_0.3.0_linux_arm64.tar.gz"
+      sha256 "a385cc6437e218835a3f73f219a0ca1437ea2c766005f5b84f4e25a6fe53e873"
       define_method(:install) do
         bin.install "agentbus"
+        bin.install "agentbus-paseo-plugin"
         bin.install "agentbusd"
       end
     end
