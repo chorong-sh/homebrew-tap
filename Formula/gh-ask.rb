@@ -5,21 +5,21 @@
 class GhAsk < Formula
   desc "Hand a question about a pull-request commit range to any command"
   homepage "https://chorong.sh"
-  version "0.2.0"
+  version "0.3.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/chorong-sh/chorong/releases/download/v0.2.0/gh-ask_0.2.0_darwin_amd64.tar.gz"
-      sha256 "5541c8f4c4e173e35ba17a8f26a9aa9e69c705755c4cfa090ead2a208d5151a1"
+      url "https://github.com/chorong-sh/chorong/releases/download/v0.3.0/gh-ask_0.3.0_darwin_amd64.tar.gz"
+      sha256 "1c4c5fb16b089cb56583e065eed9361a5ed4bac7cbb8f5037a5915590db4ee4a"
 
       define_method(:install) do
         bin.install "gh-ask"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/chorong-sh/chorong/releases/download/v0.2.0/gh-ask_0.2.0_darwin_arm64.tar.gz"
-      sha256 "8e59c10551f8d57a9541f2a37135d65d6aa0da6d4b3806596674a1575f259e75"
+      url "https://github.com/chorong-sh/chorong/releases/download/v0.3.0/gh-ask_0.3.0_darwin_arm64.tar.gz"
+      sha256 "4b2e0ea330c30a172cbfff11debcd3db94510a1b1d37e91934fb13b9f3caf0cb"
 
       define_method(:install) do
         bin.install "gh-ask"
@@ -29,15 +29,15 @@ class GhAsk < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/chorong-sh/chorong/releases/download/v0.2.0/gh-ask_0.2.0_linux_amd64.tar.gz"
-      sha256 "1d74b105fa7ba11de281efa44f4c9a95efce40eb3c0a8515ed1b8ddc63c5bdbf"
+      url "https://github.com/chorong-sh/chorong/releases/download/v0.3.0/gh-ask_0.3.0_linux_amd64.tar.gz"
+      sha256 "1dee73892cd80ad1eba123c4d422d9e81a08afdf9ac2ff8d0744f14ffca752d1"
       define_method(:install) do
         bin.install "gh-ask"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/chorong-sh/chorong/releases/download/v0.2.0/gh-ask_0.2.0_linux_arm64.tar.gz"
-      sha256 "cad4d7a14cdc54992057481036448779f8a74c76a8fd43bb02c347f9a8437a40"
+      url "https://github.com/chorong-sh/chorong/releases/download/v0.3.0/gh-ask_0.3.0_linux_arm64.tar.gz"
+      sha256 "9ae917709506f4c5512a45aded8ad66c3719deaa27bc2ab80a6a2d3f39c26f2a"
       define_method(:install) do
         bin.install "gh-ask"
       end
