@@ -5,21 +5,21 @@
 class Orgctl < Formula
   desc "Diff a declarative agent-team spec against live tabs, names, and scheduled jobs"
   homepage "https://chorong.sh"
-  version "0.2.0"
+  version "0.3.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/chorong-sh/chorong/releases/download/v0.2.0/orgctl_0.2.0_darwin_amd64.tar.gz"
-      sha256 "699f5788a180981ebcb40d11a815387757866ac5ed40f9ac84f1d352366ef669"
+      url "https://github.com/chorong-sh/chorong/releases/download/v0.3.0/orgctl_0.3.0_darwin_amd64.tar.gz"
+      sha256 "42f39ddf90e88afbd136a84d588a24cf1486a6b2ff257ce6bb1e261681c12a53"
 
       define_method(:install) do
         bin.install "orgctl"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/chorong-sh/chorong/releases/download/v0.2.0/orgctl_0.2.0_darwin_arm64.tar.gz"
-      sha256 "407ee9504275dd62fe03893e3c10c93e3b30ec74ccf20320aa5d1b01aeaaf3d3"
+      url "https://github.com/chorong-sh/chorong/releases/download/v0.3.0/orgctl_0.3.0_darwin_arm64.tar.gz"
+      sha256 "51c6cfdad664c7474cddf2725993366a8943fdac43976dddeb420e43bed65429"
 
       define_method(:install) do
         bin.install "orgctl"
@@ -29,15 +29,15 @@ class Orgctl < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/chorong-sh/chorong/releases/download/v0.2.0/orgctl_0.2.0_linux_amd64.tar.gz"
-      sha256 "c9af12bee95bf4120c53453a2398c29c6f718acb756ebc5e3145f62a9253da36"
+      url "https://github.com/chorong-sh/chorong/releases/download/v0.3.0/orgctl_0.3.0_linux_amd64.tar.gz"
+      sha256 "66a012c46c619a6ddbdf840de5b7581e4f4288be7bde4d5081052c01b5e28099"
       define_method(:install) do
         bin.install "orgctl"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/chorong-sh/chorong/releases/download/v0.2.0/orgctl_0.2.0_linux_arm64.tar.gz"
-      sha256 "cc2493ae02685a2f751433c0d05f0f8a62badf60f77993cf2eefc46d74743ad9"
+      url "https://github.com/chorong-sh/chorong/releases/download/v0.3.0/orgctl_0.3.0_linux_arm64.tar.gz"
+      sha256 "58c0b5a879b45f2a8a534de911023c06056620ca1b493b7f7c1ebeea103e7b08"
       define_method(:install) do
         bin.install "orgctl"
       end
